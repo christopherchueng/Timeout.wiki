@@ -16,5 +16,5 @@
 * Logged in users can UPDATE the name, time, snooze, and repeat of their alarm.
 * Logged in users can DELETE an alarm.
 
-# Alarm sounds
+# Alarm sounds (Bonus)
 * Logged in users will be able to add an alarm sound to play when the alarm goes off.
