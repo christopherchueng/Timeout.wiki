@@ -30,7 +30,7 @@
 | sound | string |
 | repeat | string |
 | snooze | boolean |
-| userId | integer | not null, Foreign key |
+| alarm_list_id | integer | not null, Foreign key |
 
 ![Screen Shot 2022-07-06 at 10 58 30 AM](https://user-images.githubusercontent.com/78316838/177593538-43677229-74ed-4841-9976-cca1459acac2.png)
 
