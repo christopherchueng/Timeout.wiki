@@ -1,6 +1,6 @@
 Welcome to the `Timeout` wiki!
 
-Timeout is a revamped version of Apple's alarm section in the Clock app, giving users the ability to have access to a new feature: Alarm lists! Create, update, and delete alarms to/from alarm lists to turn a group of alarms on or off with the press of a button ON TOP OF Apple's alarm functionality!
+Timeout is a revamped version of Apple's alarm section in the Clock app, giving users the ability to have access to a new feature: Alarm lists! Create, update, and delete alarms to/from alarm lists to turn a group of alarms on or off with the press of a button **on top of** Apple's alarm functionality!
 
 # [Databases Schema](https://github.com/christopherchueng/Timeout/wiki/Database-Schema)
 
