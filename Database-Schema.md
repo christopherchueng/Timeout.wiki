@@ -32,13 +32,7 @@
 | snooze | boolean |
 | userId | integer | not null, Foreign key |
 
-### `Alarm list alarms`
+![Screen Shot 2022-07-06 at 10 58 30 AM](https://user-images.githubusercontent.com/78316838/177593538-43677229-74ed-4841-9976-cca1459acac2.png)
 
-| column name | data type | details |
-| ------- | --- | --- |
-| alarm_list_id | integer | not null, Foreign key |
-| alarm_id | integer | not null, Foreign key |
-
-![Screen Shot 2022-07-06 at 9 26 30 AM](https://user-images.githubusercontent.com/78316838/177573952-5fceb304-d034-4558-bce0-863d92efa08a.png)
 
 
