@@ -14,10 +14,24 @@
   * `/dashboard`
     * list of alarms
     * list of alarm lists as well as alarms associated with them
-    * Create alarm list modal will be housed here
+    * Create/update/delete alarm list modal will be housed here
     
 # `Create alarm`
   * `/create`
     * A selection field will be provided for the time and meridiem
-    * Input field for the name
-    * 
+    * Input field for the name (DOES NOT HAVE TO BE UNIQUE!)
+    * Selection field for repeat
+    * Boolean field for snooze
+
+# `Update alarm`
+  * `/edit`
+    * A selection field will be provided for the time and meridiem
+    * Input field for the name (DOES NOT HAVE TO BE UNIQUE!)
+    * Selection field for repeat
+    * Boolean field for snooze
+
+# `Alarm list`
+  * `/:id`
+    * A list of all the alarms associated with the alarm list.
+    * To edit and delete an alarm or the entire alarm list, the user will need to click on the edit button on the alarm list first
+    * Delete alarm modals here
