@@ -14,6 +14,8 @@ List of Timeout features for Minimum Viable Product (MVP).
 
 User functionality that allows clients to maneuver through the app.
 
+# [Frontend Routes](https://github.com/christopherchueng/Timeout/wiki/Frontend-Routes)
+
 # [Wireframes](https://github.com/christopherchueng/Timeout/wiki/Wireframes)
 
 A general skeleton/idea/mood board of the UI/UX design.
